@@ -1,0 +1,31 @@
+{
+    "name": "webwagner/seo-module",
+    "description": "Module SEO polymorphique pour Laravel avec gestion automatique des balises Meta, OpenGraph et Twitter Cards",
+    "keywords": ["laravel", "seo", "meta-tags", "opengraph", "twitter-cards"],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "WebWagner",
+            "email": "webwagner@outlook.fr"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "WebWagner\\SeoModule\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "WebWagner\\SeoModule\\Providers\\SeoMetaServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
